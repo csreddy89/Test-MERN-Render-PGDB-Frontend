@@ -5,7 +5,7 @@ function App() {
   const [visitors, setVisitors] = useState([]);
   const [message, setMessage] = useState("Loading...");
 
-  const backendURL = "https://your-backend-service.onrender.com"; // 🔹 Replace with your backend Render URL
+  const backendURL = "https://test-mern-render-pgdb-backend.onrender.com"; // 🔹 Replace with your backend Render URL
 
   // Fetch message from backend
   useEffect(() => {
